@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pembelian Asuransi Mobil - Lively</title>
+    <link rel="stylesheet" href="/css/jual.css"> 
+</head>
+<body>
+
+    <header class="header">
+        <h1>Lively</h1>
+        <div class="menu">
+            <a href="/html/home.html" class="menu-item">Home</a>
+            <a href="/html/signup.html" class="menu-item">Sign Up</a>
+            <a href="/html/history.html" class="menu-item">History</a>
+        </div>
+    </header>
+
+    <main class="purchase-container">
+        <form>
+            <h1>Formulir Asuransi Mobil</h1>
+            <p class="subtitle">Lengkapi data kendaraan Anda di bawah ini untuk melanjutkan.</p>
+
+            <div class="form-grid">
+                <div class="form-column">
+                    <div class="form-group">
+                        <label for="merk">Merk Mobil</label>
+                        <input type="text" id="merk" name="merk" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="jenis">Jenis Mobil</label>
+                        <input type="text" id="jenis" name="jenis" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="tahun">Tahun Pembuatan</label>
+                        <input type="number" id="tahun" name="tahun" min="1980" max="2025" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="harga">Harga Mobil (Rp)</label>
+                        <input type="number" id="harga" name="harga" placeholder="Contoh: 250000000" required>
+                    </div>
+                </div>
+
+                <div class="form-column">
+                    <div class="form-group">
+                        <label for="plat">Nomor Plat Mobil</label>
+                        <input type="text" id="plat" name="plat" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="mesin">Nomor Mesin</label>
+                        <input type="text" id="mesin" name="mesin" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="rangka">Nomor Rangka</label>
+                        <input type="text" id="rangka" name="rangka" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="pemilik">Nama Pemilik</label>
+                        <input type="text" id="pemilik" name="pemilik" required>
+                    </div>
+                </div>
+            </div>
+
+            <div class="form-group upload-section">
+                <label for="foto">Upload Foto Kendaraan</label>
+                <p class="upload-info">Tampak depan, belakang, kiri, kanan, dashboard, dan mesin.</p>
+                <input type="file" id="foto" name="foto" multiple accept="image/*">
+            </div>
+
+            <div class="premium-section">
+                <h2>Estimasi Premi Asuransi per Tahun</h2>
+                <p id="premium-price">Rp 0</p>
+            </div>
+
+            <a href="/html/bayar.html" id="checkout-link" class="cta-button">Beli Sekarang</a>
+        </form>
+    </main>
+
+    <footer class="footer">
+        <div class="footercontainer">
+            <div class="footer-col">
+                <h3>Alamat Kami</h3>
+                <p>Jl. Merdeka No. 123, Jakarta, Indonesia</p>
+            </div> 
+            <div class="footer-col">
+                <h3>Contact Us</h3>
+                <p>Email: info@lively.com</p>
+                <p>Telp: 082297898481</p>
+            </div>
+            <div class="footer-col">
+                <h3>Follow Us</h3>
+                <p>Instagram: @lively</p>
+                <p>Facebook: Lively Official</p>
+            </div>
+        </div>
+        <div class="footerbottom">
+             <p>&copy; 2025 Lively. All rights reserved.</p>
+        </div>
+    </footer>
+    <script src="/script/mobil.js"></script>
+</body>
+</html>
+

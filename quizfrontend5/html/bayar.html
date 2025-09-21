@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout - Lively</title>
+    <link rel="stylesheet" href="/css/bayar.css">
+</head>
+<body>
+    <header class="header">
+        <h1>Lively</h1>
+        <div class="menu">
+            <a href="/html/home.html" class="menu-item">Home</a>
+            <a href="/html/signup.html" class="menu-item">Sign Up</a>
+            <a href="/html/history.html" class="menu-item">History</a>
+        </div>
+    </header>
+
+    <main class="checkout-container">
+        <form id="checkout-form">
+            <h1>Pilih Metode Pembayaran</h1>
+
+            <div class="order-summary">
+                <p>Total Premi yang Harus Dibayar</p>
+                <span id="total-premium">Memuat...</span>
+            </div>
+
+            <div class="payment-methods">
+                <div class="payment-option">
+                    <input type="radio" id="bca" name="payment" value="bca" required checked>
+                    <label for="bca">BCA Virtual Account</label>
+                </div>
+                <div class="payment-option">
+                    <input type="radio" id="gopay" name="payment" value="gopay" required>
+                    <label for="gopay">Gopay</label>
+                </div>
+            </div>
+
+            <a href="/html/home.html" id="checkout-link" class="cta-button">Bayar Sekarang</a>
+        </form>
+    </main>
+
+    <footer class="footer">
+        <div class="footercontainer">
+            <div class="footer-col">
+                <h3>Alamat Kami</h3>
+                <p>Jl. Merdeka No. 123, Jakarta, Indonesia</p>
+            </div> 
+            <div class="footer-col">
+                <h3>Contact Us</h3>
+                <p>Email: info@lively.com</p>
+                <p>Telp: 082297898481</p>
+            </div>
+            <div class="footer-col">
+                <h3>Follow Us</h3>
+                <p>Instagram: @lively</p>
+                <p>Facebook: Lively Official</p>
+            </div>
+        </div>
+        <div class="footerbottom">
+             <p>&copy; 2025 Lively. All rights reserved.</p>
+        </div>
+    </footer>
+<script href="/script/bayar.js"></script>
+</body>
+</html>
+
